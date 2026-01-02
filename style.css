@@ -1,0 +1,70 @@
+*{
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular',
+                 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+ body {
+      background-color: black;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      text-align: center;
+    }
+ .counter {
+      border: 2px solid white;
+      padding: 20px;
+      border-radius: 10px;
+      background: rgba(0, 0, 0, 0.7);
+      width: 90%;
+      max-width: 300px;
+    }
+.counter > h1 {
+  font-size: 2rem;
+  background: linear-gradient(
+    45deg,
+    red,       
+    white         
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+}
+ #increment {
+      color: white;
+      font-size: 3rem;
+      margin-bottom: 20px;
+    }
+     .btn {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+    }
+    .btn button {
+      border: 2px solid white;
+      background: transparent;
+      color: white;
+      border-radius: 50%;
+      width: 50px;
+      height: 50px;
+      font-size: 1.5rem;
+      cursor: pointer;
+      transition: background-color 0.2s, color 0.2s;
+    }
+    .btn button:hover {
+      background-color: white;
+      color: black !important;
+    }
+    @media (max-width: 400px) {
+      .btn button {
+        width: 40px;
+        height: 40px;
+        font-size: 1.2rem;
+      }
+      #increment {
+        font-size: 2.5rem;
+      }
+    }
